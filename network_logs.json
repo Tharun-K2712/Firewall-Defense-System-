@@ -1,0 +1,7 @@
+{
+    "source_ip": "10.47.211.104",
+    "port": 445,
+    "failed_attempts": 3,
+    "packet_rate": 150,
+    "protocol": "TCP"
+}

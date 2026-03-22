@@ -1,0 +1,26 @@
+[
+  {
+    "pattern": "Late Night Login",
+    "description": "User logged in between 00:00 and 05:00 AM",
+    "severity": "MEDIUM",
+    "recommendation": "Monitor activity or Revoke if unusual"
+  },
+  {
+    "pattern": "Frequent Access",
+    "description": "User accessed sensitive credentials more than 5 times in 10 minutes",
+    "severity": "HIGH",
+    "recommendation": "Immediate Revocation"
+  },
+  {
+    "pattern": "Multiple Failed Logins",
+    "description": "More than 3 failed login attempts for a single account",
+    "severity": "HIGH",
+    "recommendation": "Block IP or Account"
+  },
+  {
+    "pattern": "Admin Bypass",
+    "description": "Non-admin user attempting to access admin-only resource",
+    "severity": "CRITICAL",
+    "recommendation": "Permanent Block"
+  }
+]

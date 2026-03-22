@@ -1,0 +1,12 @@
+[
+  {
+    "attack": "SSH Brute Force",
+    "description": "Multiple failed SSH login attempts in short duration",
+    "action": "BLOCK"
+  },
+  {
+    "attack": "Port Scanning",
+    "description": "Accessing multiple ports rapidly",
+    "action": "MONITOR"
+  }
+]

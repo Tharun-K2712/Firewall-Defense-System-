@@ -1,0 +1,25 @@
+[
+    {
+        "username": "admin",
+        "password": "admin123",
+        "role": "admin",
+        "status": "active",
+        "access": ["all"]
+    },
+    {
+        "username": "temp_user_1",
+        "password": "guest123",
+        "role": "temporary",
+        "status": "active",
+        "expiry": "2026-03-22 23:59:00",
+        "access": ["gmail", "server"]
+    },
+    {
+        "username": "guest_user",
+        "password": "guestpassword",
+        "role": "temporary",
+        "status": "blocked",
+        "expiry": "2026-03-21 12:00:00",
+        "access": ["none"]
+    }
+]
